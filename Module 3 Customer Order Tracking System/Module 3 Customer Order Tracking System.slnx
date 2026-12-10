@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/CustomerOrderTrackingSystem/">
+    <File Path="CreateTable.sql" />
+    <File Path="CustomerReports.sql" />
+    <File Path="InsertData.sql" />
+  </Folder>
+</Solution>
